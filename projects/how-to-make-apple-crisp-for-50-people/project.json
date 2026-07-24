@@ -8,23 +8,94 @@
     "target_duration": 300,
     "output_format": "landscape_and_short",
     "automatic": false,
-    "created_at": "2026-07-24T07:26:25.253423+00:00"
+    "created_at": "2026-07-24T07:41:09.849365+00:00"
   },
   "status": {
     "content_extraction": "complete",
     "research": "complete",
-    "scriptwriting": "complete",
+    "script": "complete",
     "script_critic": "complete",
     "storyboard": "complete",
     "visual_assets": "complete",
     "narration": "complete",
     "audio": "complete",
     "subtitles": "complete",
-    "licensing": "complete"
+    "licensing": "complete",
+    "render": "failed",
+    "qc": "complete",
+    "production_report": "complete"
   },
   "outputs": {
-    "audio": "projects/how-to-make-apple-crisp-for-50-people/audio/final-audio.txt",
-    "subtitles": "projects/how-to-make-apple-crisp-for-50-people/subtitles/captions.srt"
+    "content_extraction": "projects/how-to-make-apple-crisp-for-50-people/source/content.json",
+    "script": "projects/how-to-make-apple-crisp-for-50-people/scripts/script.json",
+    "storyboard": "projects/how-to-make-apple-crisp-for-50-people/storyboard/scene-manifest.json",
+    "narration": "projects/how-to-make-apple-crisp-for-50-people/narration/narration.wav",
+    "audio": "projects/how-to-make-apple-crisp-for-50-people/audio/final-audio.json",
+    "subtitles": "projects/how-to-make-apple-crisp-for-50-people/subtitles/captions.srt",
+    "licensing": "projects/how-to-make-apple-crisp-for-50-people/reports/license-report.json",
+    "qc": "projects/how-to-make-apple-crisp-for-50-people/reports/qc-report.json",
+    "production_report": "projects/how-to-make-apple-crisp-for-50-people/reports/production-report.json"
   },
-  "approvals": {}
+  "approvals": {},
+  "phase": {
+    "project_id": "how-to-make-apple-crisp-for-50-people",
+    "slug": "how-to-make-apple-crisp-for-50-people",
+    "title": "How to Make Apple Crisp for 50 People",
+    "status": "active",
+    "created_at": "2026-07-24T07:41:09.849365+00:00",
+    "updated_at": "2026-07-24T07:41:20.140261+00:00",
+    "source_type": "script",
+    "source_path": "examples/apple_crisp_script.md",
+    "target_duration_seconds": 300,
+    "target_aspect_ratio": "16:9",
+    "current_stage": "production_report",
+    "completed_stages": [
+      "content_extraction",
+      "research",
+      "script",
+      "script_critic",
+      "storyboard",
+      "visual_assets",
+      "narration",
+      "audio",
+      "subtitles",
+      "licensing",
+      "qc",
+      "production_report"
+    ],
+    "failed_stages": [
+      {
+        "stage": "render",
+        "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output."
+      }
+    ],
+    "stage_timestamps": {
+      "content_extraction": "2026-07-24T07:41:09.854261+00:00",
+      "research": "2026-07-24T07:41:09.858841+00:00",
+      "script": "2026-07-24T07:41:09.863875+00:00",
+      "script_critic": "2026-07-24T07:41:09.867663+00:00",
+      "storyboard": "2026-07-24T07:41:09.877653+00:00",
+      "visual_assets": "2026-07-24T07:41:09.888132+00:00",
+      "narration": "2026-07-24T07:41:20.111286+00:00",
+      "audio": "2026-07-24T07:41:20.117484+00:00",
+      "subtitles": "2026-07-24T07:41:20.123835+00:00",
+      "licensing": "2026-07-24T07:41:20.127971+00:00",
+      "render": "2026-07-24T07:41:20.132810+00:00",
+      "qc": "2026-07-24T07:41:20.136570+00:00",
+      "production_report": "2026-07-24T07:41:20.140248+00:00"
+    },
+    "approvals": {},
+    "outputs": {},
+    "cost": {
+      "estimated": 0,
+      "actual": 0
+    },
+    "errors": [
+      {
+        "stage": "render",
+        "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output.",
+        "timestamp": "2026-07-24T07:41:20.132825+00:00"
+      }
+    ]
+  }
 }

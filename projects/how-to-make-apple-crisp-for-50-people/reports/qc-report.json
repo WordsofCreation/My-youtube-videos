@@ -1,11 +1,22 @@
 {
   "approved": false,
-  "quality_score": 6.0,
+  "quality_score": 55,
   "checks": {
     "file_exists": false,
-    "licensing_complete": true
+    "not_empty": false,
+    "licensing_complete": true,
+    "subtitle_file_exists": true,
+    "no_missing_scene_assets": true,
+    "video_stream": false,
+    "audio_stream": false,
+    "resolution_correct": false,
+    "pixel_format_web": false,
+    "codec_supported": false,
+    "duration_matches_narration": false
   },
   "recommendations": [
-    "Complete render and licensing checks before production claim."
-  ]
+    "Install FFmpeg and run render to create the MP4.",
+    "FFprobe is not installed; stream checks could not run."
+  ],
+  "blocks_final_approval": true
 }

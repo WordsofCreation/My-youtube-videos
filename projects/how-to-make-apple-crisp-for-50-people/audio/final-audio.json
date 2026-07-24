@@ -1,0 +1,9 @@
+{
+  "narration": "projects/how-to-make-apple-crisp-for-50-people/narration/narration.wav",
+  "music_enabled": false,
+  "processing": [
+    "normalize planned",
+    "fade-in/out planned"
+  ],
+  "licensing": []
+}

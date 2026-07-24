@@ -1,11 +1,11 @@
 {
   "claims": [
     {
-      "claim": "Cook hot foods to safe service temperatures and follow local holding rules.",
+      "claim": "Food-service hot holding, cooling, and reheating rules must be verified against local code.",
       "classification": "food safety",
-      "status": "verified fact",
-      "source": "USDA/FDA/local health guidance recommended",
-      "notes": "Pipeline flags for operator verification before publishing."
+      "status": "requires operator review",
+      "source": "Local health department/FDA Food Code review recommended",
+      "notes": "No exact temperatures are asserted by the generated demo script."
     }
   ]
 }
