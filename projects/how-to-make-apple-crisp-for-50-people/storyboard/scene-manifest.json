@@ -1,0 +1,222 @@
+{
+  "project_id": "how-to-make-apple-crisp-for-50-people",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "start_time": 0.0,
+      "duration": 35,
+      "narration": "If apple crisp for fifty sounds like a math problem, treat it like a kitchen system: balanced filling, crisp topping, and controlled baking.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "hook",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Hook",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "high",
+      "asset_path": null
+    },
+    {
+      "scene_id": 2,
+      "start_time": 35.0,
+      "duration": 30,
+      "narration": "I’m Chef Scott, and today we are building How to Make Apple Crisp for 50 People for a crowd without soggy apples or a pale topping.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "introduction",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Introduction",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 3,
+      "start_time": 65.0,
+      "duration": 35,
+      "narration": "Large-batch desserts need consistency. Scaling is about pan depth, even cuts, seasoning balance, and service timing.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "why it matters",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Why it matters",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 4,
+      "start_time": 100.0,
+      "duration": 45,
+      "narration": "Use firm baking apples, sugar, lemon, cinnamon, a little starch, rolled oats, flour, brown sugar, butter, and salt. Measure by weight when possible.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "ingredient overview",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Ingredient overview",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "high",
+      "asset_path": null
+    },
+    {
+      "scene_id": 5,
+      "start_time": 145.0,
+      "duration": 45,
+      "narration": "Grease shallow hotel pans, keep the apple layer even, and avoid overfilling. Two shallower pans usually bake more evenly than one deep pan.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "hotel-pan preparation",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Hotel-pan preparation",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "high",
+      "asset_path": null
+    },
+    {
+      "scene_id": 6,
+      "start_time": 190.0,
+      "duration": 45,
+      "narration": "Slice apples evenly, toss with lemon and dry ingredients, then spread them level so juices thicken instead of pooling.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "apple filling",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Apple filling technique",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "high",
+      "asset_path": null
+    },
+    {
+      "scene_id": 7,
+      "start_time": 235.0,
+      "duration": 45,
+      "narration": "Cut cold butter into oats, flour, brown sugar, cinnamon, and salt until the mixture forms coarse crumbs. Keep it cold for better texture.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "crisp topping",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Crisp topping technique",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "high",
+      "asset_path": null
+    },
+    {
+      "scene_id": 8,
+      "start_time": 280.0,
+      "duration": 35,
+      "narration": "Bake until the fruit bubbles at the edges and the topping is deeply golden. Rotate pans if your oven has hot spots.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "baking guidance",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Baking guidance",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 9,
+      "start_time": 315.0,
+      "duration": 30,
+      "narration": "For food service, plan serving time carefully and follow your local health code for hot holding, cooling, and reheating.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "holding considerations",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Holding considerations",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 10,
+      "start_time": 345.0,
+      "duration": 35,
+      "narration": "Do not crowd the pan, skip the salt, use mushy apples, or cover the crisp tightly while the topping is still steaming.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "common mistakes",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Common mistakes",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 11,
+      "start_time": 380.0,
+      "duration": 25,
+      "narration": "Build the dessert in even layers, bake for bubbling fruit and browned topping, and protect texture during service.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "summary",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Summary",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    },
+    {
+      "scene_id": 12,
+      "start_time": 405.0,
+      "duration": 20,
+      "narration": "Visit Chef Scott’s Recipe Table for the full recipe, professional cooking tips, and more culinary guides.",
+      "visual_type": "stock_video",
+      "search_queries": [
+        "call to action",
+        "apple crisp cooking close up",
+        "commercial kitchen dessert preparation"
+      ],
+      "fallback_visual": "title_card",
+      "onscreen_text": "Call to action",
+      "transition_in": "cut",
+      "transition_out": "crossfade",
+      "priority": "normal",
+      "asset_path": null
+    }
+  ],
+  "aspect_ratio_safe": true
+}

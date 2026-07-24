@@ -1,0 +1,23 @@
+{
+  "argv": [
+    "ffmpeg",
+    "-y",
+    "-f",
+    "lavfi",
+    "-i",
+    "color=c=0x3b2416:s=1920x1080:d=300:r=30",
+    "-f",
+    "lavfi",
+    "-i",
+    "anullsrc=channel_layout=stereo:sample_rate=48000",
+    "-shortest",
+    "-c:v",
+    "libx264",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:a",
+    "aac",
+    "projects/how-to-make-apple-crisp-for-50-people/renders/landscape.mp4"
+  ],
+  "shell_preview": "ffmpeg -y -f lavfi -i color=c=0x3b2416:s=1920x1080:d=300:r=30 -f lavfi -i anullsrc=channel_layout=stereo:sample_rate=48000 -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac projects/how-to-make-apple-crisp-for-50-people/renders/landscape.mp4"
+}

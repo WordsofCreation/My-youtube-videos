@@ -1,0 +1,13 @@
+[project]
+name = "chef-scott-video-agent-system"
+version = "0.1.0"
+description = "Agent-based automated video creation system for Chef Scott's Recipe Table"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2.7", "requests>=2.31", "beautifulsoup4>=4.12", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

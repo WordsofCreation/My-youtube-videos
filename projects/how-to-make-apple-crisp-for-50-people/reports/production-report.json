@@ -1,0 +1,30 @@
+{
+  "project": {
+    "project_id": "how-to-make-apple-crisp-for-50-people",
+    "title": "How to Make Apple Crisp for 50 People",
+    "slug": "how-to-make-apple-crisp-for-50-people",
+    "audience": "home cooks and food-service cooks",
+    "tone": "warm educational chef",
+    "target_duration": 300,
+    "output_format": "landscape_and_short",
+    "automatic": false,
+    "created_at": "2026-07-24T07:26:25.253423+00:00"
+  },
+  "status": {
+    "content_extraction": "StepStatus.complete",
+    "research": "StepStatus.complete",
+    "scriptwriting": "StepStatus.complete",
+    "script_critic": "StepStatus.complete",
+    "storyboard": "StepStatus.complete",
+    "visual_assets": "StepStatus.complete",
+    "narration": "StepStatus.complete",
+    "audio": "StepStatus.complete",
+    "subtitles": "StepStatus.complete",
+    "licensing": "StepStatus.complete"
+  },
+  "outputs": {
+    "audio": "projects/how-to-make-apple-crisp-for-50-people/audio/final-audio.txt",
+    "subtitles": "projects/how-to-make-apple-crisp-for-50-people/subtitles/captions.srt"
+  },
+  "note": "Do not claim production-ready until QC and licensing are approved."
+}
