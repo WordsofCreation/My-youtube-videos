@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "quality_score": 6.0,
+  "checks": {
+    "file_exists": false,
+    "licensing_complete": true
+  },
+  "recommendations": [
+    "Complete render and licensing checks before production claim."
+  ]
+}
