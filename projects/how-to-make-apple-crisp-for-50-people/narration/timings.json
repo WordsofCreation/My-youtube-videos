@@ -2,77 +2,71 @@
   "segments": [
     {
       "segment": 1,
+      "section": "Section 1",
       "start": 0.0,
-      "duration": 9.2,
-      "text": "If apple crisp for fifty sounds like a math problem, treat it like a kitchen system: balanced filling, crisp topping, and controlled baking."
+      "duration": 26.897,
+      "text": "If you need apple crisp for fifty people, treat the batch like a kitchen system, not a math problem. The goal is tender apples, bubbling juices, and a crisp topping that survives service. Start with firm baking apples, sugar, lemon, cinnamon, a modest amount of thickener, rolled oats, flour, brown sugar, cold butter, and salt. Measure by weight whenever possible so the batch stays repeatable.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-001.wav",
+      "development_fallback": true
     },
     {
       "segment": 2,
-      "start": 9.2,
-      "duration": 10.4,
-      "text": "I’m Chef Scott, and today we are building How to Make Apple Crisp for 50 People for a crowd without soggy apples or a pale topping."
+      "section": "Section 2",
+      "start": 27.147,
+      "duration": 32.69,
+      "text": "Scaling depends on pan depth and surface area. Two shallow hotel pans usually bake more evenly than one overfilled deep pan. Leave space for the fruit to bubble and record your pan size, apple weight, topping weight, oven, and bake time. Choose apples that hold structure after baking. A blend of tart and sweet firm apples gives better flavor and texture than one soft variety. Avoid bruised or mealy fruit because weak apples become watery in a large batch.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-002.wav",
+      "development_fallback": true
     },
     {
       "segment": 3,
-      "start": 19.6,
-      "duration": 6.4,
-      "text": "Large-batch desserts need consistency. Scaling is about pan depth, even cuts, seasoning balance, and service timing."
+      "section": "Section 3",
+      "start": 60.086,
+      "duration": 25.655,
+      "text": "Slice consistently. Random thin pieces collapse before thick pieces are tender, and that makes service messy. A steady cut gives you cleaner portions for cafeteria lines, banquets, and family-style service. For the filling, toss apples with lemon first, then sugar, cinnamon, salt, and thickener until every slice is lightly coated. Spread the filling level in greased pans instead of mounding the center.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-003.wav",
+      "development_fallback": true
     },
     {
       "segment": 4,
-      "start": 26.0,
-      "duration": 9.2,
-      "text": "Use firm baking apples, sugar, lemon, cinnamon, a little starch, rolled oats, flour, brown sugar, butter, and salt. Measure by weight when possible."
+      "section": "Section 4",
+      "start": 85.991,
+      "duration": 31.034,
+      "text": "For the crisp topping, combine oats, flour, brown sugar, cinnamon, and salt. Cut in cold butter until the mixture forms coarse crumbs. Keep it cold until it goes on the fruit so it bakes crumbly instead of greasy. Grease the hotel pans, divide the filling by weight, and divide the topping by weight. Label pans if they are going into different ovens. Use sheet pans underneath if your operation wants extra protection from bubbling juices.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-004.wav",
+      "development_fallback": true
     },
     {
       "segment": 5,
-      "start": 35.2,
-      "duration": 9.2,
-      "text": "Grease shallow hotel pans, keep the apple layer even, and avoid overfilling. Two shallower pans usually bake more evenly than one deep pan."
+      "section": "Section 5",
+      "start": 117.276,
+      "duration": 31.448,
+      "text": "Bake until the fruit bubbles at the edges and the topping is deeply golden. Rotate pans if your oven has hot spots. Use visual doneness and texture, not only the clock, because apple variety and pan depth change timing. For holding and service, protect the topping from trapped steam. Do not cover pans tightly while the crisp is still venting. Food-safety holding, cooling, and reheating details should be reviewed with your local procedure before production service.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-005.wav",
+      "development_fallback": true
     },
     {
       "segment": 6,
-      "start": 44.400000000000006,
-      "duration": 7.6000000000000005,
-      "text": "Slice apples evenly, toss with lemon and dry ingredients, then spread them level so juices thicken instead of pooling."
+      "section": "Section 6",
+      "start": 148.974,
+      "duration": 29.793,
+      "text": "The common mistakes are overfilling pans, skipping salt, using soft apples, adding too much thickener, and wrapping the crisp too early. In a batch for fifty people, small mistakes become obvious. My chef advice is to run the first batch as a documented production test. Weigh the apples, weigh the topping, record the pan depth, record the bake time, and taste the cooled portion. Once the system works, this dessert becomes dependable.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-006.wav",
+      "development_fallback": true
     },
     {
       "segment": 7,
-      "start": 52.00000000000001,
-      "duration": 9.2,
-      "text": "Cut cold butter into oats, flour, brown sugar, cinnamon, and salt until the mixture forms coarse crumbs. Keep it cold for better texture."
-    },
-    {
-      "segment": 8,
-      "start": 61.2,
-      "duration": 8.8,
-      "text": "Bake until the fruit bubbles at the edges and the topping is deeply golden. Rotate pans if your oven has hot spots."
-    },
-    {
-      "segment": 9,
-      "start": 70.0,
-      "duration": 7.6000000000000005,
-      "text": "For food service, plan serving time carefully and follow your local health code for hot holding, cooling, and reheating."
-    },
-    {
-      "segment": 10,
-      "start": 77.6,
-      "duration": 8.8,
-      "text": "Do not crowd the pan, skip the salt, use mushy apples, or cover the crisp tightly while the topping is still steaming."
-    },
-    {
-      "segment": 11,
-      "start": 86.39999999999999,
-      "duration": 7.199999999999999,
-      "text": "Build the dessert in even layers, bake for bubbling fruit and browned topping, and protect texture during service."
-    },
-    {
-      "segment": 12,
-      "start": 93.6,
-      "duration": 6.4,
-      "text": "Visit Chef Scott’s Recipe Table for the full recipe, professional cooking tips, and more culinary guides."
+      "section": "Section 7",
+      "start": 179.017,
+      "duration": 5.793,
+      "text": "Follow Chef Scott’s Recipe Table for more practical production cooking systems and crowd-size recipes.",
+      "path": "projects/how-to-make-apple-crisp-for-50-people/narration/segment-007.wav",
+      "development_fallback": true
     }
   ],
-  "narration_text": "projects/how-to-make-apple-crisp-for-50-people/narration/narration.txt",
-  "duration": 100.0
+  "narration_file": "projects/how-to-make-apple-crisp-for-50-people/narration/narration.wav",
+  "duration": 185.06,
+  "voice": "af_heart",
+  "provider": "kokoro",
+  "development_fallback": true
 }

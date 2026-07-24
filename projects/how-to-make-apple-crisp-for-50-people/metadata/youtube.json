@@ -1,65 +1,38 @@
 {
   "youtube_title": "How to Make Apple Crisp for 50 People",
-  "description": "Visit Chef Scott’s Recipe Table for the full recipe, professional cooking tips, and more culinary guides.",
-  "chapters": [
-    {
-      "time": 35,
-      "title": "Hook"
-    },
-    {
-      "time": 30,
-      "title": "Introduction"
-    },
-    {
-      "time": 35,
-      "title": "Why it matters"
-    },
-    {
-      "time": 45,
-      "title": "Ingredient overview"
-    },
-    {
-      "time": 45,
-      "title": "Hotel-pan preparation"
-    },
-    {
-      "time": 45,
-      "title": "Apple filling technique"
-    },
-    {
-      "time": 45,
-      "title": "Crisp topping technique"
-    },
-    {
-      "time": 35,
-      "title": "Baking guidance"
-    },
-    {
-      "time": 30,
-      "title": "Holding considerations"
-    },
-    {
-      "time": 35,
-      "title": "Common mistakes"
-    },
-    {
-      "time": 25,
-      "title": "Summary"
-    },
-    {
-      "time": 20,
-      "title": "Call to action"
-    }
-  ],
+  "description": "Follow Chef Scott’s Recipe Table for more practical production cooking systems and crowd-size recipes.",
   "tags": [
     "apple crisp",
-    "dessert for a crowd",
-    "Chef Scott",
-    "food service dessert"
+    "dessert for a crowd"
   ],
-  "keywords": [
-    "how to make apple crisp for 50 people"
-  ],
-  "pinned_comment": "What crowd-size dessert should Chef Scott cover next?",
-  "social_caption": "Learn the system for apple crisp that serves a crowd."
+  "chapters": [
+    {
+      "title": "Section 1",
+      "duration": 27
+    },
+    {
+      "title": "Section 2",
+      "duration": 33
+    },
+    {
+      "title": "Section 3",
+      "duration": 26
+    },
+    {
+      "title": "Section 4",
+      "duration": 31
+    },
+    {
+      "title": "Section 5",
+      "duration": 31
+    },
+    {
+      "title": "Section 6",
+      "duration": 30
+    },
+    {
+      "title": "Section 7",
+      "duration": 6
+    }
+  ]
 }
