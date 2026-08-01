@@ -79,3 +79,22 @@ Pexels and Pixabay metadata is recorded, but operators remain responsible for ve
 ## Known limitations
 
 Phase 1 uses simple cards/solid rendering and does not yet perform advanced clip compositing, cinematic edits, automatic YouTube publishing, paid generation APIs, or full speech alignment.
+
+## Phase 2 review workflow
+
+Phase 2 adds deterministic storyboard enrichment, asset-candidate review, local approval controls, brand presets, optional local music command construction, Short edit plans, thumbnail variants, expanded QC, and dependency-aware scene revisions while keeping default media-production cost at $0.
+
+Key commands:
+
+```bash
+python -m app dashboard --project projects/how-to-make-apple-crisp-for-50-people
+python -m app generate-candidates --project projects/how-to-make-apple-crisp-for-50-people --no-download
+python -m app approve-asset --project projects/how-to-make-apple-crisp-for-50-people --scene 4 --candidate fallback-scene-4
+python -m app replace-asset --project projects/how-to-make-apple-crisp-for-50-people --scene 7 --file local-assets/apple-topping.mp4
+python -m app build-short --project projects/how-to-make-apple-crisp-for-50-people --candidate 1
+python -m app build-thumbnails --project projects/how-to-make-apple-crisp-for-50-people
+python -m app audio-qc --project projects/how-to-make-apple-crisp-for-50-people
+python -m app revise-scene --project projects/how-to-make-apple-crisp-for-50-people --scene 7 --new-query "chef spreading oat crumble over sliced apples"
+```
+
+See `docs/phase2.md` for dashboard security, manual uploads, music licensing, Short workflow, thumbnail workflow, partial rerendering, QC scoring, and demonstration notes.

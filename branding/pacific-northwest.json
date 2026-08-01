@@ -1,0 +1,24 @@
+{
+  "brand_name": "Chef Scott\u2019s Recipe Table",
+  "theme": "Pacific Northwest",
+  "tagline": "Seasonal food, scalable technique",
+  "primary_font": "DejaVu Sans",
+  "secondary_font": "DejaVu Sans",
+  "safe_margins": {
+    "x": 100,
+    "y": 76
+  },
+  "logo_position": "top-left",
+  "logo_size": 0.11,
+  "default_call_to_action": "Follow for more Northwest kitchen notes.",
+  "default_transition": "crossfade",
+  "subtitle_layout": "soft_panel",
+  "thumbnail_layout": "cool_natural",
+  "website_url": "",
+  "intro_text": "Chef Scott\u2019s Recipe Table",
+  "outro_text": "Follow for more Northwest kitchen notes.",
+  "title_layout": "centered",
+  "lower_third_layout": "safe_left",
+  "music_enabled_by_default": false,
+  "font_license_notes": "Uses system font fallback; no bundled font license required."
+}

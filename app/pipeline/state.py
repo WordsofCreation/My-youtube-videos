@@ -17,7 +17,11 @@ class ProjectStateManager:
         cfg=ProjectConfig(project_id=slug,title=title,slug=path.name,audience=audience,tone=tone,target_duration=target_duration,automatic=automatic,created_at=now())
         phase=ProjectPhaseState(project_id=slug,slug=path.name,title=title,created_at=cfg.created_at,updated_at=cfg.created_at,source_type=source_type,source_path=source_path,target_duration_seconds=target_duration)
         state=ProjectState(config=cfg,phase=phase); self.save(path,state); return path,state
-    def load(self, project: Path): return ProjectState.model_validate(read_json(Path(project)/'project.json'))
+    def load(self, project: Path):
+        data=read_json(Path(project)/'project.json')
+        if isinstance(data.get('config'),dict): data['config']=ProjectConfig(**data['config'])
+        if isinstance(data.get('phase'),dict): data['phase']=ProjectPhaseState(**data['phase'])
+        return ProjectState.model_validate(data)
     def save(self,project,state):
         if state.phase: state.phase.updated_at=now()
         safe_write_json(Path(project)/'project.json', state.model_dump(mode='json'))

@@ -1,0 +1,24 @@
+{
+  "brand_name": "Chef Scott\u2019s Recipe Table",
+  "theme": "Rustic Culinary",
+  "tagline": "Practical recipes for real kitchens",
+  "primary_font": "DejaVu Sans",
+  "secondary_font": "DejaVu Sans",
+  "safe_margins": {
+    "x": 96,
+    "y": 72
+  },
+  "logo_position": "top-right",
+  "logo_size": 0.12,
+  "default_call_to_action": "Subscribe for practical chef-tested recipes.",
+  "default_transition": "crossfade",
+  "subtitle_layout": "landscape_bottom",
+  "thumbnail_layout": "warm_hero",
+  "website_url": "",
+  "intro_text": "Chef Scott\u2019s Recipe Table",
+  "outro_text": "Subscribe for practical chef-tested recipes.",
+  "title_layout": "centered",
+  "lower_third_layout": "safe_left",
+  "music_enabled_by_default": false,
+  "font_license_notes": "Uses system font fallback; no bundled font license required."
+}
