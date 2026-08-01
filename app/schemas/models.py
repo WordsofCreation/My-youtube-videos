@@ -2,6 +2,22 @@ from __future__ import annotations
 from enum import Enum
 from pydantic import BaseModel, Field, field_validator
 
+
+class ScenePurpose(str, Enum):
+    hook='hook'; introduction='introduction'; ingredient_overview='ingredient_overview'; process_demonstration='process_demonstration'; technique_explanation='technique_explanation'; equipment_detail='equipment_detail'; warning='warning'; common_mistake='common_mistake'; chef_tip='chef_tip'; transition='transition'; summary='summary'; call_to_action='call_to_action'; branded_outro='branded_outro'
+
+class AssetState(str, Enum):
+    pending='pending'; recommended='recommended'; approved='approved'; rejected='rejected'; downloaded='downloaded'; missing='missing'; replaced='replaced'; unlicensed='unlicensed'
+
+class FocalPoint(BaseModel):
+    x: float = 0.5; y: float = 0.45
+
+class LicenseMetadata(BaseModel):
+    license: str = ''; creator: str = ''; source_url: str = ''; attribution_requirement: str = 'verify before publishing'; commercial_use_status: str = 'unknown'; usage_notes: str = ''
+
+class AssetCandidate(BaseModel):
+    candidate_id: str; provider: str; asset_id: str = ''; creator: str = ''; source_url: str = ''; local_preview_path: str = ''; local_full_resolution_path: str = ''; width: int | None = None; height: int | None = None; duration: float | None = None; orientation: str = 'unknown'; relevance_score: float = 0; technical_score: float = 0; continuity_score: float = 0; duplicate_penalty: float = 0; final_ranking_score: float = 0; license_metadata: LicenseMetadata = Field(default_factory=LicenseMetadata); approval_status: AssetState = AssetState.pending; rejection_reason: str = ''; reasoning: list[str] = Field(default_factory=list); concerns: list[str] = Field(default_factory=list); user_provided: bool = False; original_filename: str = ''
+
 class StepStatus(str, Enum):
     pending='pending'; running='running'; complete='complete'; failed='failed'; approved='approved'; blocked='blocked'
 
@@ -48,15 +64,15 @@ class ScriptScores(BaseModel):
     def average(self): return sum(self.model_dump().values())/8
 class Scene(BaseModel):
     scene_id: int; sequence: int | None = None; start_time: float = 0; duration: float = 8; estimated_duration_seconds: float | None = None; narration: str = ''; narration_text: str | None = None
-    visual_type: str = 'stock_video'; search_queries: list[str] = Field(default_factory=list); fallback_queries: list[str] = Field(default_factory=list); fallback_visual: str = 'title_card'
-    onscreen_text: str = ''; on_screen_text: str | None = None; transition: str = 'crossfade'; transition_in: str = 'cut'; transition_out: str = 'crossfade'; priority: str = 'normal'; asset_status: str = 'pending'; selected_asset: dict | None = None; asset_path: str | None = None
+    purpose: ScenePurpose = ScenePurpose.process_demonstration; visual_strategy: str = 'stock_video'; visual_type: str = 'stock_video'; primary_subject: str = ''; action: str = ''; camera_angle: str = 'medium'; search_queries: list[str] = Field(default_factory=list); fallback_queries: list[str] = Field(default_factory=list); negative_terms: list[str] = Field(default_factory=list); fallback_visual: str = 'title_card'
+    onscreen_text: str = ''; on_screen_text: str | None = None; overlay_type: str = ''; transition: str = 'crossfade'; transition_in: str = 'cut'; transition_out: str = 'crossfade'; motion_style: str = 'natural'; continuity_group: str = ''; priority: str = 'normal'; stock_risk_notes: list[str] = Field(default_factory=list); user_footage_recommended: bool = False; focal_point: FocalPoint = Field(default_factory=FocalPoint); portrait_strategy: str = 'center_crop'; approval_status: str = 'pending'; asset_status: str = 'pending'; selected_asset: dict | None = None; asset_path: str | None = None
     def model_post_init(self, __context):
         if self.sequence is None: self.sequence=self.scene_id
         if self.estimated_duration_seconds is None: self.estimated_duration_seconds=self.duration
         if self.narration_text is None: self.narration_text=self.narration
         if self.on_screen_text is None: self.on_screen_text=self.onscreen_text
 class SceneManifest(BaseModel):
-    project_id: str; scenes: list[Scene]; aspect_ratio_safe: bool = True; total_duration_seconds: float = 0
+    project_id: str; scenes: list[Scene]; aspect_ratio_safe: bool = True; total_duration_seconds: float = 0; visual_diversity_score: float = 0; planning_notes: list[str] = Field(default_factory=list)
     @field_validator('scenes')
     @classmethod
     def non_empty(cls,v):

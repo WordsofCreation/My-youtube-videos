@@ -1,0 +1,6 @@
+{
+  "landscape_mp4": "projects/how-to-make-apple-crisp-for-50-people/renders/landscape.mp4",
+  "short_candidate_1": "projects/how-to-make-apple-crisp-for-50-people/renders/short-candidate-1.mp4",
+  "short_candidate_2": "projects/how-to-make-apple-crisp-for-50-people/renders/short-candidate-2.mp4",
+  "render_limitation": "FFmpeg unavailable in current environment; .ffmpeg.json command manifests generated instead."
+}

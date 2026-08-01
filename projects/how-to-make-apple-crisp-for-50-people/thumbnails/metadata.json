@@ -1,8 +1,35 @@
 {
   "variants": [
     {
+      "variant": 1,
+      "strategy": "dish-focused",
       "file": "projects/how-to-make-apple-crisp-for-50-people/thumbnails/thumb-1.svg",
-      "text": "Apple Crisp for 50"
+      "text": "APPLE CRISP FOR 50",
+      "license": "Original generated graphic; source assets must be verified if replaced.",
+      "approved": true
+    },
+    {
+      "variant": 2,
+      "strategy": "technique-focused",
+      "file": "projects/how-to-make-apple-crisp-for-50-people/thumbnails/thumb-2.svg",
+      "text": "HOTEL PAN APPLE CRISP",
+      "license": "Original generated graphic; source assets must be verified if replaced.",
+      "approved": false
+    },
+    {
+      "variant": 3,
+      "strategy": "text-led-educational",
+      "file": "projects/how-to-make-apple-crisp-for-50-people/thumbnails/thumb-3.svg",
+      "text": "SCALE IT WITHOUT RUINING IT",
+      "license": "Original generated graphic; source assets must be verified if replaced.",
+      "approved": false
     }
+  ],
+  "final_approved_thumbnail": "projects/how-to-make-apple-crisp-for-50-people/thumbnails/thumb-1.svg",
+  "editable": true,
+  "rules": [
+    "minimal text",
+    "dominant subject",
+    "human review required for misleading imagery"
   ]
 }

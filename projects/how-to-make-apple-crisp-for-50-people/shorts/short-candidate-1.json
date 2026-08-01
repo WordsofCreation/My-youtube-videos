@@ -1,0 +1,25 @@
+{
+  "candidate": 1,
+  "format": "tip",
+  "title": "One Apple Crisp Scaling Tip",
+  "description": "Development vertical edit plan; uses fallback visuals until approved assets are selected.",
+  "target_resolution": "1080x1920",
+  "target_duration_seconds": 56.275,
+  "hook": "Make apple crisp for a crowd without losing texture.",
+  "scene_ids": [
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "structure": [
+    "Hook",
+    "Problem",
+    "Technique",
+    "Result",
+    "Call to action"
+  ],
+  "portrait_strategy": "animated_crop with focal-point metadata",
+  "narration": "Leave space for the fruit to bubble and record your pan size, apple weight, topping weight, oven, and bake time.  Choose apples that hold structure after baking. A blend of tart and sweet firm apples gives better flavor and texture than one soft variety.  Avoid bruised or mealy fruit because weak apples become watery in a large batch. Slice consistently.  Random thin pieces collapse before thick pieces are tender, and that makes service messy.  A steady cut gives you cleaner portions for cafeteria lines, banquets, and family-style service. For the filling, toss apples with lemon first, then sugar, cinnamon, salt, and thickener until every slice is lightly coated.  Spread the filling level in greased pans instead of mounding the center. For the crisp topping, combine oats, flour, brown sugar, cinnamon, and salt.  Cut in cold butter until the mixture forms coarse crumbs."
+}

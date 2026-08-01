@@ -1,0 +1,24 @@
+{
+  "brand_name": "Chef Scott\u2019s Recipe Table",
+  "theme": "Clean Instructional",
+  "tagline": "Clear culinary systems",
+  "primary_font": "DejaVu Sans",
+  "secondary_font": "DejaVu Sans",
+  "safe_margins": {
+    "x": 110,
+    "y": 80
+  },
+  "logo_position": "bottom-right",
+  "logo_size": 0.1,
+  "default_call_to_action": "Save this lesson for your next batch.",
+  "default_transition": "crossfade",
+  "subtitle_layout": "clean_lower",
+  "thumbnail_layout": "high_contrast",
+  "website_url": "",
+  "intro_text": "Chef Scott\u2019s Recipe Table",
+  "outro_text": "Save this lesson for your next batch.",
+  "title_layout": "centered",
+  "lower_third_layout": "safe_left",
+  "music_enabled_by_default": false,
+  "font_license_notes": "Uses system font fallback; no bundled font license required."
+}

@@ -1,0 +1,13 @@
+{
+  "quality_score": 100,
+  "approved": true,
+  "checks": {
+    "file_exists": true,
+    "ffprobe_available": false
+  },
+  "findings": [],
+  "pronunciation_review_required": [
+    "Kokoro/local fallback pronunciations require human review unless marked approved."
+  ],
+  "limitations": "Automated loudness is approximate unless FFmpeg ebur128/loudnorm first-pass analysis is performed."
+}

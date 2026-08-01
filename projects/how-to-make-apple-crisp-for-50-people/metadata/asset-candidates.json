@@ -1,0 +1,737 @@
+{
+  "max_candidates": 5,
+  "downloaded_full_resolution_candidates": false,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "recommended_candidate_id": "fallback-scene-1",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-1",
+          "provider": "local_fallback",
+          "asset_id": "fallback-1",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-1-fallback-scene-1.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, cooking, kitchen, preparation, professional, serving, sliced, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 2,
+      "recommended_candidate_id": "fallback-scene-2",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-2",
+          "provider": "local_fallback",
+          "asset_id": "fallback-2",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-2-fallback-scene-2.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, baking, cooking, kitchen, medium, preparation, professional, sliced",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 3,
+      "recommended_candidate_id": "fallback-scene-3",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-3",
+          "provider": "local_fallback",
+          "asset_id": "fallback-3",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-3-fallback-scene-3.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 8.69,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: baking, close, cooking, hotel, kitchen, pan, preparation, professional",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 4,
+      "recommended_candidate_id": "fallback-scene-4",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-4",
+          "provider": "local_fallback",
+          "asset_id": "fallback-4",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-4-fallback-scene-4.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 11.172,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, baking, cooking, kitchen, preparation, professional, sliced, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 5,
+      "recommended_candidate_id": "fallback-scene-5",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-5",
+          "provider": "local_fallback",
+          "asset_id": "fallback-5",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-5-fallback-scene-5.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, cooking, kitchen, medium, preparation, preparing, professional, sliced",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 6,
+      "recommended_candidate_id": "fallback-scene-6",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-6",
+          "provider": "local_fallback",
+          "asset_id": "fallback-6",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-6-fallback-scene-6.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apple, close, cooking, crisp, kitchen, preparation, professional, slicing",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 7,
+      "recommended_candidate_id": "fallback-scene-7",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-7",
+          "provider": "local_fallback",
+          "asset_id": "fallback-7",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-7-fallback-scene-7.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, cooking, kitchen, preparation, professional, sliced, slicing, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 8,
+      "recommended_candidate_id": "fallback-scene-8",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-8",
+          "provider": "local_fallback",
+          "asset_id": "fallback-8",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-8-fallback-scene-8.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.103,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 10,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: cooking, crumble, kitchen, medium, mixing, oat, preparation, professional",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 9,
+      "recommended_candidate_id": "fallback-scene-9",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-9",
+          "provider": "local_fallback",
+          "asset_id": "fallback-9",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-9-fallback-scene-9.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 10,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: baking, close, cooking, crumble, kitchen, oat, preparation, professional",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 10,
+      "recommended_candidate_id": "fallback-scene-10",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-10",
+          "provider": "local_fallback",
+          "asset_id": "fallback-10",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-10-fallback-scene-10.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.103,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: cooking, hotel, kitchen, pan, preparation, preparing, professional, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 11,
+      "recommended_candidate_id": "fallback-scene-11",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-11",
+          "provider": "local_fallback",
+          "asset_id": "fallback-11",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-11-fallback-scene-11.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 9.103,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 10,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: baking, cooking, crumble, kitchen, medium, oat, preparation, professional",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 12,
+      "recommended_candidate_id": "fallback-scene-12",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-12",
+          "provider": "local_fallback",
+          "asset_id": "fallback-12",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-12-fallback-scene-12.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 11.172,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 10,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: close, cooking, crumble, kitchen, oat, preparation, professional, serving",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 13,
+      "recommended_candidate_id": "fallback-scene-13",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-13",
+          "provider": "local_fallback",
+          "asset_id": "fallback-13",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-13-fallback-scene-13.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 11.172,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: cooking, hotel, kitchen, pan, preparation, professional, serving, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 14,
+      "recommended_candidate_id": "fallback-scene-14",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-14",
+          "provider": "local_fallback",
+          "asset_id": "fallback-14",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-14-fallback-scene-14.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, cooking, kitchen, medium, preparation, preparing, professional, sliced",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 15,
+      "recommended_candidate_id": "fallback-scene-15",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-15",
+          "provider": "local_fallback",
+          "asset_id": "fallback-15",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-15-fallback-scene-15.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 12.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apples, baking, close, cooking, kitchen, preparation, professional, sliced",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 16,
+      "recommended_candidate_id": "fallback-scene-16",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-16",
+          "provider": "local_fallback",
+          "asset_id": "fallback-16",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-16-fallback-scene-16.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 5.0,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apple, cooking, crisp, kitchen, preparation, preparing, professional, wide",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    },
+    {
+      "scene_id": 17,
+      "recommended_candidate_id": "fallback-scene-17",
+      "candidates": [
+        {
+          "candidate_id": "fallback-scene-17",
+          "provider": "local_fallback",
+          "asset_id": "fallback-17",
+          "creator": "",
+          "source_url": "",
+          "local_preview_path": "projects/how-to-make-apple-crisp-for-50-people/visuals/previews/scene-17-fallback-scene-17.svg",
+          "local_full_resolution_path": "",
+          "width": 1920,
+          "height": 1080,
+          "duration": 5.793,
+          "orientation": "landscape",
+          "relevance_score": 60,
+          "technical_score": 50,
+          "continuity_score": 5,
+          "duplicate_penalty": 0,
+          "final_ranking_score": 100,
+          "license_metadata": {
+            "license": "Original project-generated fallback card",
+            "creator": "Chef Scott’s Recipe Table",
+            "source_url": "",
+            "attribution_requirement": "verify before publishing",
+            "commercial_use_status": "owned",
+            "usage_notes": ""
+          },
+          "approval_status": "recommended",
+          "rejection_reason": "",
+          "reasoning": [
+            "Metadata keywords matched: apple, cooking, crisp, kitchen, medium, preparation, preparing, professional",
+            "Landscape orientation inferred from metadata",
+            "Resolution metadata meets preview needs",
+            "Duration metadata covers the scene"
+          ],
+          "concerns": [],
+          "user_provided": false,
+          "original_filename": ""
+        }
+      ]
+    }
+  ]
+}

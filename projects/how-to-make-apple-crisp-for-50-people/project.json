@@ -43,7 +43,7 @@
     "title": "How to Make Apple Crisp for 50 People",
     "status": "active",
     "created_at": "2026-07-24T07:41:09.849365+00:00",
-    "updated_at": "2026-07-24T07:41:20.140261+00:00",
+    "updated_at": "2026-07-24T12:36:37.648470+00:00",
     "source_type": "script",
     "source_path": "examples/apple_crisp_script.md",
     "target_duration_seconds": 300,
@@ -67,22 +67,26 @@
       {
         "stage": "render",
         "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output."
+      },
+      {
+        "stage": "render",
+        "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output."
       }
     ],
     "stage_timestamps": {
-      "content_extraction": "2026-07-24T07:41:09.854261+00:00",
-      "research": "2026-07-24T07:41:09.858841+00:00",
-      "script": "2026-07-24T07:41:09.863875+00:00",
-      "script_critic": "2026-07-24T07:41:09.867663+00:00",
-      "storyboard": "2026-07-24T07:41:09.877653+00:00",
-      "visual_assets": "2026-07-24T07:41:09.888132+00:00",
-      "narration": "2026-07-24T07:41:20.111286+00:00",
-      "audio": "2026-07-24T07:41:20.117484+00:00",
-      "subtitles": "2026-07-24T07:41:20.123835+00:00",
-      "licensing": "2026-07-24T07:41:20.127971+00:00",
-      "render": "2026-07-24T07:41:20.132810+00:00",
-      "qc": "2026-07-24T07:41:20.136570+00:00",
-      "production_report": "2026-07-24T07:41:20.140248+00:00"
+      "content_extraction": "2026-07-24T12:36:27.279093+00:00",
+      "research": "2026-07-24T12:36:27.287037+00:00",
+      "script": "2026-07-24T12:36:27.293970+00:00",
+      "script_critic": "2026-07-24T12:36:27.300205+00:00",
+      "storyboard": "2026-07-24T12:36:27.308862+00:00",
+      "visual_assets": "2026-07-24T12:36:27.328285+00:00",
+      "narration": "2026-07-24T12:36:37.612544+00:00",
+      "audio": "2026-07-24T12:36:37.619529+00:00",
+      "subtitles": "2026-07-24T12:36:37.624946+00:00",
+      "licensing": "2026-07-24T12:36:37.629047+00:00",
+      "render": "2026-07-24T12:36:37.638714+00:00",
+      "qc": "2026-07-24T12:36:37.644487+00:00",
+      "production_report": "2026-07-24T12:36:37.648455+00:00"
     },
     "approvals": {},
     "outputs": {},
@@ -95,6 +99,11 @@
         "stage": "render",
         "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output.",
         "timestamp": "2026-07-24T07:41:20.132825+00:00"
+      },
+      {
+        "stage": "render",
+        "error": "FFmpeg is not installed. Install ffmpeg to render MP4 output.",
+        "timestamp": "2026-07-24T12:36:37.638733+00:00"
       }
     ]
   }
